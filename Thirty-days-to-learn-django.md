@@ -334,3 +334,184 @@ python manage.py migrate
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" height="145"/>
 
 
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=header" width="100%" height="145"/>
+
+<h1 align="center" > Day Eleven</h1>
+
+<p align="center" > This is a template </p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" height="145"/>
+
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=header" width="100%" height="145"/>
+
+<h1 align="center" > Day Twelve</h1>
+
+<p align="center" > This is a template </p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" height="145"/>
+
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=header" width="100%" height="145"/>
+
+<h1 align="center" > Day Thirteen</h1>
+
+<p align="center" > This is a template </p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" height="145"/>
+
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=header" width="100%" height="145"/>
+
+<h1 align="center" > Day Fourteen</h1>
+
+<p align="center" > This is a template </p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" height="145"/>
+
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=header" width="100%" height="145"/>
+
+<h1 align="center" > Day Fifteen</h1>
+
+<p align="center" > This is a template </p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" height="145"/>
+
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=header" width="100%" height="145"/>
+
+<h1 align="center" > Day Sixteen</h1>
+
+<p align="center" > This is a template </p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" height="145"/>
+
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=header" width="100%" height="145"/>
+
+<h1 align="center" > Day Seventeen</h1>
+
+<p align="center" > This is a template </p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" height="145"/>
+
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=header" width="100%" height="145"/>
+
+<h1 align="center" > Day Eighteen</h1>
+
+<p align="center" > This is a template </p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" height="145"/>
+
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=header" width="100%" height="145"/>
+
+<h1 align="center" > Day Nineteen</h1>
+
+<p align="center" > This is a template </p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" height="145"/>
+
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=header" width="100%" height="145"/>
+
+<h1 align="center" > Day Twenty</h1>
+
+<p align="center" > This is a template </p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" height="145"/>
+
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=header" width="100%" height="145"/>
+
+<h1 align="center" > Day Twenty-One</h1>
+
+<p align="center" > This is a template </p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" height="145"/>
+
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=header" width="100%" height="145"/>
+
+<h1 align="center" > Day Twenty-Two</h1>
+
+<p align="center" > This is a template </p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" height="145"/>
+
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=header" width="100%" height="145"/>
+
+<h1 align="center" > Day Twenty-Three</h1>
+
+<p align="center" > This is a template </p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" height="145"/>
+
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=header" width="100%" height="145"/>
+
+<h1 align="center" > Day Twenty-Four</h1>
+
+<p align="center" > This is a template </p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" height="145"/>
+
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=header" width="100%" height="145"/>
+
+<h1 align="center" > Day Twenty-Five</h1>
+
+<p align="center" > This is a template </p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" height="145"/>
+
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=header" width="100%" height="145"/>
+
+<h1 align="center" > Day Twenty-Six</h1>
+
+<p align="center" > This is a template </p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" height="145"/>
+
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=header" width="100%" height="145"/>
+
+<h1 align="center" > Day Twenty-Seven</h1>
+
+<p align="center" > This is a template </p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" height="145"/>
+
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=header" width="100%" height="145"/>
+
+<h1 align="center" > Day Twenty-Eight</h1>
+
+<p align="center" > This is a template </p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" height="145"/>
+
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=header" width="100%" height="145"/>
+
+<h1 align="center" > Day Twenty-nine</h1>
+
+<p align="center" > This is a template </p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" height="145"/>
+
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=header" width="100%" height="145"/>
+
+<h1 align="center" > Day Thirty</h1>
+
+<p align="center" > This is a template </p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" height="145"/>
+
+
